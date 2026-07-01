@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6p0002/X/v1
+canonical_location: https://kanripo.org/bkk/KR6p0002/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 無量壽經記
+  identifiers:
+    krp: KR6p0002
+    cbeta: X22n0397
+    cbeta_old_id: X22n0397
+    authorityid: CA0003415
+    json_key: X0397
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X22/X22n0397.xml
+    old_id: X22n0397
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6p0002_000-X.yaml, hash: 'sha256:8cd2b6b090209fd2c4f469868d0c316cfd8acb37588053f8c7fbbc0b295282d0'}
+  - {seq: 1, filename: KR6p0002_001-X.yaml, hash: 'sha256:7eb55b2c1630e7849cf973123f1d0768b6b416bbf7088915c905444385d4fc52'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6p0002_000-X.markers.yaml, hash: 'sha256:1869566a857405c9df6d4c079ec2b1accf4fc398cb9c05726902dbcd5908453e'}
+  - {seq: 1, role: markers, filename: assets/KR6p0002_001-X.markers.yaml, hash: 'sha256:191b626177a26fb73d3e382ea3f378c53f5e878b05a0ec46820b47bd4f5eacf7'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6p0002_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 16437
+  label: 無量壽經記卷上
+  type: juan
+  level: 1
+hash: sha256:bb96d498d02fc8140efdfaa397b565526aeff8598cd787636b13699cfe1053c7

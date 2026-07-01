@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6p0002/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 無量壽經記
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X22/X22n0397.xml
+    old_id: X22n0397
+hash: sha256:8cd2b6b090209fd2c4f469868d0c316cfd8acb37588053f8c7fbbc0b295282d0
