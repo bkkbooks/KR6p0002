@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6p0002_000.yaml, hash: 'sha256:8cd2b6b090209fd2c4f469868d0c316cfd8acb37588053f8c7fbbc0b295282d0'}
-  - {seq: 1, filename: KR6p0002_001.yaml, hash: 'sha256:9b1723fe580b02958582f57f96e0d3304bab6ae709be1def54b690703a988829'}
+  - {seq: 1, filename: KR6p0002_001.yaml, hash: 'sha256:7eb55b2c1630e7849cf973123f1d0768b6b416bbf7088915c905444385d4fc52'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6p0002_001.markers.yaml, hash: 'sha256:a5fa2f675c82674670a3b1955e8d0487b2c38626839f50de39f14acfa80b5564'}
+  - {seq: 0, role: markers, filename: assets/KR6p0002_000.markers.yaml, hash: 'sha256:441f7c437140535f2574c070f9adc51b99ee639bb4f67cf654ec6b08e573960c'}
+  - {seq: 1, role: markers, filename: assets/KR6p0002_001.markers.yaml, hash: 'sha256:f7c7ddc80fd35da669d67673418a3c1e51e7d9f3af6f6e2b264798d2159980a4'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 無量壽經記卷上
   type: juan
   level: 1
-hash: sha256:fd7b234c124ad176cb3e5f1ade54c1f71177205d55ce273f96e07268f50a0cfd
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:6524847699a7e390cc6fdac9879f3c28a382684cbf4d444aa34f2a9b5f9a555e
